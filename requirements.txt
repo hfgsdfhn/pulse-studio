@@ -1,0 +1,8 @@
+# Pulse Studio backend
+# Python 3.11+ (tested on 3.12 / Windows 11)
+
+fastapi==0.166.0
+uvicorn[standard]==0.56.0
+pyelftools==0.33
+pyocd==0.47.0
+pywebview==6.2.1

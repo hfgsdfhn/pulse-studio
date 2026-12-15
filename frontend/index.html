@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171714" />
+    <meta
+      name="description"
+      content="Pulse Studio — 通过 SWD 调试器观察和写入固件变量，无需在单片机中植入调试代码。"
+    />
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <title>Pulse Studio</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #f4f3ef;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: #f4f3ef;
+        color: #1c1b1a;
+        font-family: "Segoe UI", "Microsoft YaHei", sans-serif;
+      }
+      #boot .mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 15px;
+        background: #1c1b1a;
+        display: grid;
+        place-items: center;
+        animation: breathe 1.6s ease-in-out infinite;
+      }
+      #boot .mark::after {
+        content: "";
+        width: 18px;
+        height: 18px;
+        border-radius: 50%;
+        border: 2px solid #f4f3ef;
+        border-top-color: #a99cff;
+      }
+      @keyframes breathe {
+        0%,
+        100% {
+          transform: scale(0.96);
+          opacity: 0.75;
+        }
+        50% {
+          transform: scale(1);
+          opacity: 1;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="boot"><div class="mark"></div></div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

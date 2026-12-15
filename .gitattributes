@@ -1,0 +1,12 @@
+# Normalize text files in the repository; keep binaries untouched.
+* text=auto
+
+*.png binary
+*.ico binary
+*.elf binary
+*.axf binary
+*.bin binary
+*.zip binary
+*.exe binary
+*.dll binary
+*.pyd binary
