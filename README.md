@@ -347,4 +347,4 @@ node scripts/capture_ui.mjs ..\artifacts
 
 ## License
 
-内部工程示例。pyOCD、uPlot、React、Lucide 等依赖遵循各自许可证。
+本仓库未附带开源许可证（默认保留所有权利）；如需在其他项目中复用，请先联系仓库作者。pyOCD、uPlot、React、Lucide 等第三方依赖遵循各自许可证。
